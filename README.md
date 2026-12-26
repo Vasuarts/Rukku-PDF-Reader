@@ -4,7 +4,7 @@ A small offline PDF reader and opener.
 
 - Pick PDFs from your phone, keep them in a searchable list, read with scroll and zoom.
 - Appears in Android's **Open with** menu for PDFs (Files, WhatsApp, Gmail, etc.).
-- PDF.js is bundled, so it works with no internet. No permissions requested.
+- PDF.js is bundled, so it works with no internet. Lists every PDF in shared storage (needs file access permission).
 
 Package: `com.rushika.pdfreader` · Android 8.0+ (API 26) · no third-party libraries.
 
